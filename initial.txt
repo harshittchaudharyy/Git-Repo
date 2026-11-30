@@ -1,2 +1,1 @@
-This line was resolved manually after merging b3 into b2.
-initial change B
+Question 7 - Final manually resolved version.

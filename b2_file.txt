@@ -1,3 +1,4 @@
 This file is created in branch b2
 This content is added in branch b3
 Another changes in b2_file on b3
+Modified b2_file content.
